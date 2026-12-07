@@ -1,0 +1,41 @@
+---
+- name: Use myvhost role in the playbook
+  hosts: node4
+  become: true
+  
+  pre_tasks:
+    - name: pre_tasks message
+      ansible.builtin.debug:
+        msg: 'Ensure web server is configured.'
+
+  roles:
+    - myvhost
+
+
+  
+  tasks:
+    - name: Ensure that the firewalld package is installed
+      ansible.builtin.dnf:
+        name: firewalld
+        state: latest
+
+    - name: firewalld service is enable and start
+      ansible.builtin.service:
+        name: firewalld
+        state: started
+        enabled: true
+
+    - name: Ensure that http service is enable on firewall
+      ansible.posix.firewalld:
+        service: http
+        permanent: true
+        immediate: true
+        state: enabled
+
+  post_tasks:
+    - name: post_tasks message
+      ansible.builtin.debug:
+        msg: 'Web server is configured.'      
+
+  
+

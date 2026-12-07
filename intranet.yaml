@@ -1,0 +1,55 @@
+---
+- name: Enable intranet services
+  hosts: node1
+  become: true
+  tasks:
+
+
+  - name: Ensure tha the httpd and firewalld packackage is up to date.
+    ansible.builtin.dnf:
+      name: 
+        - httpd
+        - firewalld
+      state: latest
+
+  - name: add content to /var/www/html/index.html
+    ansible.builtin.lineinfile:
+      path: /var/www/html/index.html
+      line:  "Welcome to the example.com intranet!"
+      create: true
+
+  - name: Start and enable firewalld.
+    ansible.builtin.service:
+      name: firewalld
+      state: started
+      enabled: true
+
+  - name: permit traffic in default zone for http service
+    ansible.posix.firewalld:
+      service: http
+      permanent: true
+      state: enabled
+      immediate: true
+
+
+  - name: Start and enable httpd 
+    ansible.builtin.service:
+      name: httpd
+      state: started    
+      enabled: true
+
+
+- name: Test intranet web server
+  hosts: control
+  connection: local
+  become: false
+  tasks:
+
+  - name: Connect to the internet web server
+    ansible.builtin.uri:
+      url: http://node1
+      return_content: true
+      status_code: 200
+
+
+    

@@ -1,0 +1,19 @@
+---
+- name: Looping over a dictionary
+  hosts:  node1
+  vars: 
+    fruits:
+      apple:  true
+      pear: false
+
+  tasks:
+    - name: Print dictionary as list
+      ansible.builtin.debug:
+        msg:  "{{ fruits | dict2items }}"
+         
+
+    - name: Print dict value with loop
+      ansible.builtin.debug:
+        msg:  "{{ item['value'] }}"
+      loop: "{{ fruits | dict2items }}"  
+

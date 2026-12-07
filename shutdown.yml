@@ -1,0 +1,10 @@
+---
+- name: Shutdown all managed nodes
+  hosts: all
+  become: true
+  tasks:
+    - name: Shutdown the server
+      ansible.builtin.command: /sbin/shutdown -h now
+      async: 1
+      poll: 0
+

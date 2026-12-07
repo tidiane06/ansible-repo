@@ -1,0 +1,20 @@
+---     
+- name: Registering loop output
+  hosts: node1
+  tasks:
+    - name: run some commands
+      command:  "{{item }}"
+      loop:
+        - ps
+        - uptime
+        - uname -r 
+      register: mycmds_task
+
+    - name: Print loop command vsriable 
+      debug: var=mycmds_task
+
+
+      
+    - name: What is the kernel release? 
+      debug: 
+        msg:  "{{ mycmds_task['results'][2]['stdout'] }}"

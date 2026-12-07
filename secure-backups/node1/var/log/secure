@@ -1,0 +1,203 @@
+Dec 18 12:47:48 rhel9 polkitd[712]: Loading rules from directory /etc/polkit-1/rules.d
+Dec 18 12:47:48 rhel9 polkitd[712]: Loading rules from directory /usr/share/polkit-1/rules.d
+Dec 18 12:47:48 rhel9 polkitd[712]: Finished loading, compiling and executing 13 rules
+Dec 18 12:47:48 rhel9 polkitd[712]: Acquired the name org.freedesktop.PolicyKit1 on the system bus
+Dec 18 12:47:50 rhel9 sshd[861]: Server listening on 0.0.0.0 port 22.
+Dec 18 12:47:50 rhel9 sshd[861]: Server listening on :: port 22.
+Dec 18 12:47:50 rhel9 systemd[900]: pam_unix(systemd-user:session): session opened for user gdm(uid=42) by gdm(uid=0)
+Dec 18 12:47:51 rhel9 gdm-launch-environment][889]: pam_unix(gdm-launch-environment:session): session opened for user gdm(uid=42) by (uid=0)
+Dec 18 12:47:54 rhel9 polkitd[712]: Registered Authentication Agent for unix-session:c1 (system bus name :1.24 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+Dec 18 12:48:12 rhel9 gdm-password][1770]: gkr-pam: unable to locate daemon control file
+Dec 18 12:48:12 rhel9 gdm-password][1770]: gkr-pam: stashed password to try later in open session
+Dec 18 12:48:12 rhel9 accounts-daemon[715]: request by system-bus-name::1.57 [gdm-session-worker [pam/gdm-password] pid:1770 uid:0]: cache user 'root'
+Dec 18 12:48:12 rhel9 systemd[1782]: pam_unix(systemd-user:session): session opened for user root(uid=0) by root(uid=0)
+Dec 18 12:48:12 rhel9 gdm-password][1770]: pam_unix(gdm-password:session): session opened for user root(uid=0) by root(uid=0)
+Dec 18 12:48:12 rhel9 gdm-password][1770]: gkr-pam: gnome-keyring-daemon started properly and unlocked keyring
+Dec 18 12:48:13 rhel9 polkitd[712]: Registered Authentication Agent for unix-session:2 (system bus name :1.66 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+Dec 18 12:48:17 rhel9 gdm-launch-environment][889]: pam_unix(gdm-launch-environment:session): session closed for user gdm
+Dec 18 12:48:17 rhel9 polkitd[712]: Unregistered Authentication Agent for unix-session:c1 (system bus name :1.24, object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8) (disconnected from bus)
+Dec 18 12:51:46 rhel9 userhelper[2580]: running '/usr/sbin/subscription-manager register' with root privileges on behalf of 'root'
+Dec 18 12:52:23 rhel9 userhelper[2598]: running '/usr/sbin/subscription-manager unregister' with root privileges on behalf of 'root'
+Dec 18 12:52:29 rhel9 userhelper[2616]: running '/usr/sbin/subscription-manager register' with root privileges on behalf of 'root'
+Dec 18 12:56:18 rhel9 polkitd[712]: Reloading rules
+Dec 18 12:56:18 rhel9 polkitd[712]: Collecting garbage unconditionally...
+Dec 18 12:56:18 rhel9 polkitd[712]: Loading rules from directory /etc/polkit-1/rules.d
+Dec 18 12:56:18 rhel9 polkitd[712]: Loading rules from directory /usr/share/polkit-1/rules.d
+Dec 18 12:56:18 rhel9 polkitd[712]: Finished loading, compiling and executing 13 rules
+Dec 18 12:56:18 rhel9 polkitd[712]: Reloading rules
+Dec 18 12:56:18 rhel9 polkitd[712]: Collecting garbage unconditionally...
+Dec 18 12:56:18 rhel9 polkitd[712]: Loading rules from directory /etc/polkit-1/rules.d
+Dec 18 12:56:18 rhel9 polkitd[712]: Loading rules from directory /usr/share/polkit-1/rules.d
+Dec 18 12:56:18 rhel9 polkitd[712]: Finished loading, compiling and executing 13 rules
+Dec 18 12:56:18 rhel9 polkitd[712]: Reloading rules
+Dec 18 12:56:18 rhel9 polkitd[712]: Collecting garbage unconditionally...
+Dec 18 12:56:18 rhel9 polkitd[712]: Loading rules from directory /etc/polkit-1/rules.d
+Dec 18 12:56:18 rhel9 polkitd[712]: Loading rules from directory /usr/share/polkit-1/rules.d
+Dec 18 12:56:18 rhel9 polkitd[712]: Finished loading, compiling and executing 13 rules
+Dec 18 12:56:18 rhel9 polkitd[712]: Reloading rules
+Dec 18 12:56:18 rhel9 polkitd[712]: Collecting garbage unconditionally...
+Dec 18 12:56:18 rhel9 polkitd[712]: Loading rules from directory /etc/polkit-1/rules.d
+Dec 18 12:56:18 rhel9 polkitd[712]: Loading rules from directory /usr/share/polkit-1/rules.d
+Dec 18 12:56:18 rhel9 polkitd[712]: Finished loading, compiling and executing 13 rules
+Dec 18 12:57:07 rhel9 polkitd[712]: Reloading rules
+Dec 18 12:57:07 rhel9 polkitd[712]: Collecting garbage unconditionally...
+Dec 18 12:57:07 rhel9 polkitd[712]: Loading rules from directory /etc/polkit-1/rules.d
+Dec 18 12:57:07 rhel9 polkitd[712]: Loading rules from directory /usr/share/polkit-1/rules.d
+Dec 18 12:57:07 rhel9 polkitd[712]: Finished loading, compiling and executing 13 rules
+Dec 18 12:57:07 rhel9 polkitd[712]: Reloading rules
+Dec 18 12:57:07 rhel9 polkitd[712]: Collecting garbage unconditionally...
+Dec 18 12:57:07 rhel9 polkitd[712]: Loading rules from directory /etc/polkit-1/rules.d
+Dec 18 12:57:07 rhel9 polkitd[712]: Loading rules from directory /usr/share/polkit-1/rules.d
+Dec 18 12:57:07 rhel9 polkitd[712]: Finished loading, compiling and executing 13 rules
+Dec 18 12:57:08 rhel9 polkitd[712]: Reloading rules
+Dec 18 12:57:08 rhel9 polkitd[712]: Collecting garbage unconditionally...
+Dec 18 12:57:08 rhel9 polkitd[712]: Loading rules from directory /etc/polkit-1/rules.d
+Dec 18 12:57:08 rhel9 polkitd[712]: Loading rules from directory /usr/share/polkit-1/rules.d
+Dec 18 12:57:08 rhel9 polkitd[712]: Finished loading, compiling and executing 13 rules
+Dec 18 12:57:08 rhel9 polkitd[712]: Reloading rules
+Dec 18 12:57:08 rhel9 polkitd[712]: Collecting garbage unconditionally...
+Dec 18 12:57:08 rhel9 polkitd[712]: Loading rules from directory /etc/polkit-1/rules.d
+Dec 18 12:57:08 rhel9 polkitd[712]: Loading rules from directory /usr/share/polkit-1/rules.d
+Dec 18 12:57:08 rhel9 polkitd[712]: Finished loading, compiling and executing 13 rules
+Dec 18 12:57:40 rhel9 userdel[8248]: delete user 'cockpit-wsinstance'
+Dec 18 12:57:40 rhel9 userdel[8248]: removed group 'cockpit-wsinstance' owned by 'cockpit-wsinstance'
+Dec 18 12:57:40 rhel9 userdel[8248]: removed shadow group 'cockpit-wsinstance' owned by 'cockpit-wsinstance'
+Dec 18 12:57:46 rhel9 polkitd[712]: Reloading rules
+Dec 18 12:57:46 rhel9 polkitd[712]: Collecting garbage unconditionally...
+Dec 18 12:57:46 rhel9 polkitd[712]: Loading rules from directory /etc/polkit-1/rules.d
+Dec 18 12:57:46 rhel9 polkitd[712]: Loading rules from directory /usr/share/polkit-1/rules.d
+Dec 18 12:57:46 rhel9 polkitd[712]: Finished loading, compiling and executing 13 rules
+Dec 18 12:57:46 rhel9 polkitd[712]: Reloading rules
+Dec 18 12:57:46 rhel9 polkitd[712]: Collecting garbage unconditionally...
+Dec 18 12:57:46 rhel9 polkitd[712]: Loading rules from directory /etc/polkit-1/rules.d
+Dec 18 12:57:46 rhel9 polkitd[712]: Loading rules from directory /usr/share/polkit-1/rules.d
+Dec 18 12:57:46 rhel9 polkitd[712]: Finished loading, compiling and executing 13 rules
+Dec 18 12:57:46 rhel9 polkitd[712]: Reloading rules
+Dec 18 12:57:46 rhel9 polkitd[712]: Collecting garbage unconditionally...
+Dec 18 12:57:46 rhel9 polkitd[712]: Loading rules from directory /etc/polkit-1/rules.d
+Dec 18 12:57:46 rhel9 polkitd[712]: Loading rules from directory /usr/share/polkit-1/rules.d
+Dec 18 12:57:46 rhel9 polkitd[712]: Finished loading, compiling and executing 13 rules
+Dec 18 12:57:46 rhel9 polkitd[712]: Reloading rules
+Dec 18 12:57:46 rhel9 polkitd[712]: Collecting garbage unconditionally...
+Dec 18 12:57:46 rhel9 polkitd[712]: Loading rules from directory /etc/polkit-1/rules.d
+Dec 18 12:57:46 rhel9 polkitd[712]: Loading rules from directory /usr/share/polkit-1/rules.d
+Dec 18 12:57:46 rhel9 polkitd[712]: Finished loading, compiling and executing 13 rules
+Dec 18 12:57:51 rhel9 polkitd[712]: Reloading rules
+Dec 18 12:57:51 rhel9 polkitd[712]: Collecting garbage unconditionally...
+Dec 18 12:57:51 rhel9 polkitd[712]: Loading rules from directory /etc/polkit-1/rules.d
+Dec 18 12:57:51 rhel9 polkitd[712]: Loading rules from directory /usr/share/polkit-1/rules.d
+Dec 18 12:57:51 rhel9 polkitd[712]: Finished loading, compiling and executing 13 rules
+Dec 18 12:57:51 rhel9 polkitd[712]: Reloading rules
+Dec 18 12:57:51 rhel9 polkitd[712]: Collecting garbage unconditionally...
+Dec 18 12:57:51 rhel9 polkitd[712]: Loading rules from directory /etc/polkit-1/rules.d
+Dec 18 12:57:51 rhel9 polkitd[712]: Loading rules from directory /usr/share/polkit-1/rules.d
+Dec 18 12:57:51 rhel9 polkitd[712]: Finished loading, compiling and executing 13 rules
+Dec 18 12:58:07 rhel9 polkitd[712]: Reloading rules
+Dec 18 12:58:07 rhel9 polkitd[712]: Collecting garbage unconditionally...
+Dec 18 12:58:07 rhel9 polkitd[712]: Loading rules from directory /etc/polkit-1/rules.d
+Dec 18 12:58:07 rhel9 polkitd[712]: Loading rules from directory /usr/share/polkit-1/rules.d
+Dec 18 12:58:07 rhel9 polkitd[712]: Finished loading, compiling and executing 13 rules
+Dec 18 12:58:07 rhel9 polkitd[712]: Reloading rules
+Dec 18 12:58:07 rhel9 polkitd[712]: Collecting garbage unconditionally...
+Dec 18 12:58:07 rhel9 polkitd[712]: Loading rules from directory /etc/polkit-1/rules.d
+Dec 18 12:58:07 rhel9 polkitd[712]: Loading rules from directory /usr/share/polkit-1/rules.d
+Dec 18 12:58:07 rhel9 polkitd[712]: Finished loading, compiling and executing 13 rules
+Dec 18 13:03:35 rhel9 sshd[861]: Received signal 15; terminating.
+Dec 18 13:03:35 rhel9 sshd[49738]: Server listening on 0.0.0.0 port 22.
+Dec 18 13:03:35 rhel9 sshd[49738]: Server listening on :: port 22.
+Dec 18 13:03:35 rhel9 sshd[49738]: Received signal 15; terminating.
+Dec 18 13:03:35 rhel9 sshd[49745]: Server listening on 0.0.0.0 port 22.
+Dec 18 13:03:35 rhel9 sshd[49745]: Server listening on :: port 22.
+Dec 18 13:08:04 rhel9 polkitd[83733]: Loading rules from directory /etc/polkit-1/rules.d
+Dec 18 13:08:04 rhel9 polkitd[83733]: Loading rules from directory /usr/share/polkit-1/rules.d
+Dec 18 13:08:04 rhel9 polkitd[83733]: Finished loading, compiling and executing 13 rules
+Dec 18 13:08:04 rhel9 polkitd[83733]: Acquired the name org.freedesktop.PolicyKit1 on the system bus
+Dec 18 13:08:04 rhel9 polkitd[83733]: Registered Authentication Agent for unix-session:2 (system bus name :1.66 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+Dec 18 13:14:11 rhel9 gdm-password][117262]: pam_unix(gdm-password:auth): conversation failed
+Dec 18 13:14:12 rhel9 gdm-password][117270]: pam_unix(gdm-password:auth): conversation failed
+Dec 18 13:14:17 rhel9 gdm-password][117276]: gkr-pam: unlocked login keyring
+Dec 18 13:16:15 rhel9 useradd[117306]: new group: name=student, GID=1001
+Dec 18 13:16:15 rhel9 useradd[117306]: new user: name=student, UID=1001, GID=1001, home=/home/student, shell=/bin/bash, from=/dev/pts/0
+Dec 18 13:16:25 rhel9 useradd[117317]: new group: name=devops, GID=1002
+Dec 18 13:16:25 rhel9 useradd[117317]: new user: name=devops, UID=1002, GID=1002, home=/home/devops, shell=/bin/bash, from=/dev/pts/0
+Dec 18 13:16:57 rhel9 passwd[117330]: pam_unix(passwd:chauthtok): password changed for student
+Dec 18 13:16:57 rhel9 passwd[117330]: gkr-pam: couldn't update the login keyring password: no old password was entered
+Dec 18 13:17:13 rhel9 passwd[117339]: pam_unix(passwd:chauthtok): password changed for devops
+Dec 18 13:17:13 rhel9 passwd[117339]: gkr-pam: couldn't update the login keyring password: no old password was entered
+Dec 18 13:18:36 node1 polkitd[729]: Loading rules from directory /etc/polkit-1/rules.d
+Dec 18 13:18:36 node1 polkitd[729]: Loading rules from directory /usr/share/polkit-1/rules.d
+Dec 18 13:18:37 node1 polkitd[729]: Finished loading, compiling and executing 13 rules
+Dec 18 13:18:37 node1 polkitd[729]: Acquired the name org.freedesktop.PolicyKit1 on the system bus
+Dec 18 13:18:43 node1 sshd[907]: Server listening on 0.0.0.0 port 22.
+Dec 18 13:18:43 node1 sshd[907]: Server listening on :: port 22.
+Dec 18 13:18:43 node1 systemd[949]: pam_unix(systemd-user:session): session opened for user gdm(uid=42) by gdm(uid=0)
+Dec 18 13:18:44 node1 gdm-launch-environment][931]: pam_unix(gdm-launch-environment:session): session opened for user gdm(uid=42) by (uid=0)
+Dec 18 13:18:56 node1 polkitd[729]: Registered Authentication Agent for unix-session:c1 (system bus name :1.29 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+Dec 18 14:24:57 node1 polkitd[731]: Loading rules from directory /etc/polkit-1/rules.d
+Dec 18 14:24:57 node1 polkitd[731]: Loading rules from directory /usr/share/polkit-1/rules.d
+Dec 18 14:24:57 node1 polkitd[731]: Finished loading, compiling and executing 13 rules
+Dec 18 14:24:57 node1 polkitd[731]: Acquired the name org.freedesktop.PolicyKit1 on the system bus
+Dec 18 14:24:59 node1 sshd[906]: Server listening on 0.0.0.0 port 22.
+Dec 18 14:24:59 node1 sshd[906]: Server listening on :: port 22.
+Dec 18 14:25:00 node1 systemd[946]: pam_unix(systemd-user:session): session opened for user gdm(uid=42) by gdm(uid=0)
+Dec 18 14:25:00 node1 gdm-launch-environment][927]: pam_unix(gdm-launch-environment:session): session opened for user gdm(uid=42) by (uid=0)
+Dec 18 14:25:04 node1 polkitd[731]: Registered Authentication Agent for unix-session:c1 (system bus name :1.29 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+Dec 18 14:27:30 node1 sshd[1806]: Connection closed by authenticating user student 192.168.1.5 port 43402 [preauth]
+Dec 18 14:27:44 node1 sshd[1808]: Connection closed by authenticating user student 192.168.1.5 port 48072 [preauth]
+Dec 18 14:28:00 node1 sshd[1810]: Accepted password for student from 192.168.1.5 port 55760 ssh2
+Dec 18 14:28:01 node1 systemd[1815]: pam_unix(systemd-user:session): session opened for user student(uid=1001) by student(uid=0)
+Dec 18 14:28:01 node1 sshd[1810]: pam_unix(sshd:session): session opened for user student(uid=1001) by student(uid=0)
+Dec 18 14:29:26 node1 sshd[2293]: Connection closed by authenticating user student 192.168.1.5 port 57444 [preauth]
+Dec 18 14:29:26 node1 sshd[2295]: Connection closed by authenticating user student 192.168.1.5 port 57456 [preauth]
+Dec 18 14:29:32 node1 sshd[1830]: Received disconnect from 192.168.1.5 port 55760:11: disconnected by user
+Dec 18 14:29:32 node1 sshd[1830]: Disconnected from user student 192.168.1.5 port 55760
+Dec 18 14:29:32 node1 sshd[1810]: pam_unix(sshd:session): session closed for user student
+Dec 18 14:29:34 node1 sshd[2297]: Accepted password for student from 192.168.1.5 port 57466 ssh2
+Dec 18 14:29:34 node1 sshd[2297]: pam_unix(sshd:session): session opened for user student(uid=1001) by student(uid=0)
+Dec 18 14:29:34 node1 sshd[2301]: Received disconnect from 192.168.1.5 port 57466:11: disconnected by user
+Dec 18 14:29:34 node1 sshd[2301]: Disconnected from user student 192.168.1.5 port 57466
+Dec 18 14:29:34 node1 sshd[2297]: pam_unix(sshd:session): session closed for user student
+Dec 18 14:29:42 node1 sshd[2334]: Accepted publickey for student from 192.168.1.5 port 41296 ssh2: RSA SHA256:0Cza88lczylgD7QtD8zjP25iGE+XTuEl1l2x2Urcs6U
+Dec 18 14:29:42 node1 sshd[2334]: pam_unix(sshd:session): session opened for user student(uid=1001) by student(uid=0)
+Dec 18 14:31:59 node1 sshd[2337]: Received disconnect from 192.168.1.5 port 41296:11: disconnected by user
+Dec 18 14:31:59 node1 sshd[2337]: Disconnected from user student 192.168.1.5 port 41296
+Dec 18 14:31:59 node1 sshd[2334]: pam_unix(sshd:session): session closed for user student
+Dec 18 14:32:13 node1 sshd[3037]: Accepted publickey for student from 192.168.1.5 port 58388 ssh2: RSA SHA256:0Cza88lczylgD7QtD8zjP25iGE+XTuEl1l2x2Urcs6U
+Dec 18 14:32:13 node1 systemd[3041]: pam_unix(systemd-user:session): session opened for user student(uid=1001) by student(uid=0)
+Dec 18 14:32:13 node1 sshd[3037]: pam_unix(sshd:session): session opened for user student(uid=1001) by student(uid=0)
+Dec 18 14:32:44 node1 sudo[3490]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-vgqftmjnafhfluzqjjkqoztkfkuprkhm ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1766086361.6847787-8740-101761176140171/AnsiballZ_setup.py'
+Dec 18 14:32:44 node1 sudo[3490]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1001)
+Dec 18 14:32:46 node1 sudo[3490]: pam_unix(sudo:session): session closed for user root
+Dec 18 14:32:54 node1 sudo[3727]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-eaghldanonfucwulbyncyllpchbuzxeu ; ANSIBLE_ASYNC_DIR=\'~/.ansible_async\' /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1766086372.8090174-8936-280864553274609/async_wrapper.py j125358912113 1 /home/student/.ansible/tmp/ansible-tmp-1766086372.8090174-8936-280864553274609/AnsiballZ_command.py _'
+Dec 18 14:32:54 node1 sudo[3727]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1001)
+Dec 18 14:32:56 node1 sudo[3727]: pam_unix(sudo:session): session closed for user root
+Dec 23 17:53:28 node1 polkitd[731]: Loading rules from directory /etc/polkit-1/rules.d
+Dec 23 17:53:28 node1 polkitd[731]: Loading rules from directory /usr/share/polkit-1/rules.d
+Dec 23 17:53:28 node1 polkitd[731]: Finished loading, compiling and executing 13 rules
+Dec 23 17:53:28 node1 polkitd[731]: Acquired the name org.freedesktop.PolicyKit1 on the system bus
+Dec 23 17:53:32 node1 sshd[916]: Server listening on 0.0.0.0 port 22.
+Dec 23 17:53:32 node1 sshd[916]: Server listening on :: port 22.
+Dec 23 17:53:32 node1 systemd[956]: pam_unix(systemd-user:session): session opened for user gdm(uid=42) by gdm(uid=0)
+Dec 23 17:53:33 node1 gdm-launch-environment][938]: pam_unix(gdm-launch-environment:session): session opened for user gdm(uid=42) by (uid=0)
+Dec 23 17:53:36 node1 polkitd[731]: Registered Authentication Agent for unix-session:c1 (system bus name :1.28 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+Dec 23 18:33:17 node1 sshd[2032]: Accepted publickey for student from 192.168.1.5 port 35370 ssh2: RSA SHA256:0Cza88lczylgD7QtD8zjP25iGE+XTuEl1l2x2Urcs6U
+Dec 23 18:33:18 node1 systemd[2036]: pam_unix(systemd-user:session): session opened for user student(uid=1001) by student(uid=0)
+Dec 23 18:33:19 node1 sshd[2032]: pam_unix(sshd:session): session opened for user student(uid=1001) by student(uid=0)
+Dec 23 18:33:28 node1 sshd[2032]: pam_unix(sshd:session): session closed for user student
+Dec 23 22:08:06 node1 gdm-launch-environment][2589]: pam_unix(gdm-launch-environment:session): session opened for user gdm(uid=42) by (uid=0)
+Dec 23 22:08:19 node1 polkitd[731]: Registered Authentication Agent for unix-session:c2 (system bus name :1.90 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+Dec 24 11:38:30 node1 polkitd[730]: Loading rules from directory /etc/polkit-1/rules.d
+Dec 24 11:38:30 node1 polkitd[730]: Loading rules from directory /usr/share/polkit-1/rules.d
+Dec 24 11:38:30 node1 polkitd[730]: Finished loading, compiling and executing 13 rules
+Dec 24 11:38:30 node1 polkitd[730]: Acquired the name org.freedesktop.PolicyKit1 on the system bus
+Dec 24 11:38:42 node1 sshd[915]: Server listening on 0.0.0.0 port 22.
+Dec 24 11:38:42 node1 sshd[915]: Server listening on :: port 22.
+Dec 24 11:38:44 node1 systemd[959]: pam_unix(systemd-user:session): session opened for user gdm(uid=42) by gdm(uid=0)
+Dec 24 11:38:45 node1 gdm-launch-environment][940]: pam_unix(gdm-launch-environment:session): session opened for user gdm(uid=42) by (uid=0)
+Dec 24 11:38:58 node1 polkitd[730]: Registered Authentication Agent for unix-session:c1 (system bus name :1.28 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+Dec 24 12:20:53 node1 sshd[2222]: Accepted publickey for student from 192.168.1.5 port 46070 ssh2: RSA SHA256:0Cza88lczylgD7QtD8zjP25iGE+XTuEl1l2x2Urcs6U
+Dec 24 12:20:53 node1 systemd[2226]: pam_unix(systemd-user:session): session opened for user student(uid=1001) by student(uid=0)
+Dec 24 12:20:53 node1 sshd[2222]: pam_unix(sshd:session): session opened for user student(uid=1001) by student(uid=0)
+Dec 24 12:20:55 node1 sudo[2446]: student : TTY=pts/0 ; PWD=/home/student ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-uuwxgyvnvbjdiyqptrsubhecuerxtewp ; /usr/bin/python3 /home/student/.ansible/tmp/ansible-tmp-1766596854.2107215-25-61964303359966/AnsiballZ_setup.py'
+Dec 24 12:20:55 node1 sudo[2446]: pam_unix(sudo:session): session opened for user root(uid=0) by student(uid=1001)
+Dec 24 12:20:56 node1 sudo[2446]: pam_unix(sudo:session): session closed for user root

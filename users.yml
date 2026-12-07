@@ -1,0 +1,19 @@
+---
+- name: creating a user that uses the variables defined in the encryped file
+  hosts: node4
+  become: true
+  vars_files:
+    - secret.yml
+
+
+  tasks:
+
+
+    - name: reate user accounts in managed nodes4
+      ansible.builtin.user:
+        name: "{{ username }}"
+        password: "{{ passhash }}"
+        state: present
+
+
+    

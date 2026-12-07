@@ -1,0 +1,16 @@
+node6
+
+
+[db_dev]
+node1
+
+
+
+[db_prod]
+node2
+ubuntu-24.server.com
+
+
+[webapp]
+node4
+node5

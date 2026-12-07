@@ -1,0 +1,35 @@
+---
+- name: More loop example
+  hosts: node1
+  become: true
+  vars:
+    users:
+      - name: alice
+        membership:
+          - forest
+          - desert
+      - name: alice   
+        membership:
+          - forest
+
+  tasks:  
+
+    - name: Add goups
+      ansible.builtin.group:
+        name: "{{ item }}"
+        state: present
+      loop:
+        - forest
+        - desert
+
+    - name: Add users
+      ansible.builtin.user:
+        name: "{{ item['name'] }}"
+        groups: "{{ item['membership'] }}"
+        append: true
+        state: present
+      loop: "{{ users }}"
+
+    
+
+

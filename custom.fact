@@ -1,0 +1,7 @@
+[general]
+web_package = httpd
+firewall_package = firewalld
+service = httpd
+state = started
+enabled = true
+

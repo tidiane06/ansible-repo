@@ -1,0 +1,120 @@
+---
+- name: Web application server is deployed
+  hosts: node1
+  become: true
+  vars:
+    packages:
+      - nginx
+      - php-fpm
+      - firewalld
+    web_service: nginx
+    app_service: php-fpm
+    firewall_service: firewalld
+    firewall_service_rules:
+      - http
+    web_config_src: files/nginx.conf.standard
+    web_config_dst: /etc/nginx/nginx.conf
+    app_config_src: files/php-fpm.conf.standard
+    app_config_dst: /etc/php-fpm.conf
+    app_pool_config_src: files/www.conf.standard
+    app_pool_config_dst: /etc/php-fpm.d/www.conf
+    php_fpm_log_dir: /var/log/php-fpm
+    php_fpm_logs:
+      - php-fpm.log
+      - www-access.log
+    php_fpm_user: apache
+    php_fpm_group: apache
+
+  tasks:
+    - name: "{{ packages }} packages are installed"
+      ansible.builtin.dnf:
+        name: "{{ packages }}"
+        state: present
+  
+
+
+    - name: Make sure services are running
+      ansible.builtin.service:
+        name: "{{ item }}"
+        state: started
+        enabled: true
+      loop:
+        - "{{ web_service }}"
+        - "{{ app_service }}"
+        - "{{ firewall_service }}"
+      
+
+
+    - name: Allow services through the firewall
+      ansible.posix.firewalld:
+        service: "{{ item }}"
+        state: enabled
+        immediate: true
+        permanent: true
+      loop: "{{ firewall_service_rules }}"
+
+
+
+    - name: Ensure php-fpm log directory exists
+      ansible.builtin.file:
+        path: "{{ php_fpm_log_dir }}"
+        state: directory
+        owner: "{{ php_fpm_user }}"
+        group: "{{ php_fpm_group }}"
+        mode: '0750'
+
+    - name: Ensure php-fpm log files exist
+      ansible.builtin.file:
+        path: "{{ php_fpm_log_dir }}/{{ item }}"
+        state: touch
+        owner: "{{ php_fpm_user }}"
+        group: "{{ php_fpm_group }}"
+        mode: '0640'
+      loop: "{{ php_fpm_logs }}"
+
+
+
+    - name: The {{ web_config_dst }} file has been deployed
+      ansible.builtin.copy:
+        src: "{{ web_config_src }}"
+        dest: "{{ web_config_dst }}"
+        mode: "0644"
+        validate: 'nginx -t -c %s'
+      notify:
+        - restart web service
+
+    
+
+    - name: The {{ app_config_dst }} file has been deployed
+      ansible.builtin.copy:
+        src: "{{ app_config_src }}"
+        dest: "{{ app_config_dst }}"
+        mode: "0644"
+        validate: 'php-fpm -t -y %s'
+      notify:
+        - restart app service
+
+    
+
+    - name: Deploy php-fpm pool config
+      ansible.builtin.copy:
+        src: "{{ app_pool_config_src }}"
+        dest: "{{ app_pool_config_dst }}"
+        mode: "0644"
+        validate: 'php-fpm -t -y %s'
+      notify:
+        - restart app service
+
+
+  handlers:
+    - name: restart web service
+      ansible.builtin.service:
+        name: "{{ web_service }}"
+        state: restarted
+
+    - name: restart app service
+      ansible.builtin.service:
+        name: "{{ app_service }}"
+        state: restarted
+
+

@@ -1,0 +1,3 @@
+Add a task to the play that uses the ansible.builtin.copy module to copy the
+/home/student/file-manage/files/users.txt file to all managed hosts. It
+must set the following parameters for the users.txt file:

@@ -1,0 +1,27 @@
+---
+- name: install and start Apache HTTPD
+  hosts:  web
+  become: true 
+
+  tasks:
+    - name: httpd package installation
+      ansible.builtin.dnf:
+        name: httpd
+        state: present
+
+
+    - name: correct index.html is present
+      ansible.builtin.copy:
+        src: files/index.html
+        dest: /var/www/html/index.html
+
+
+    - name:  httpd is started and enabled
+      ansible.builtin.service:
+        name: httpd
+        state: started
+        enabled: true
+
+
+
+       

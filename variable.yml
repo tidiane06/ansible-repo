@@ -1,0 +1,69 @@
+---
+- name: Deploy ans start Apache httpd web server
+  hosts:  node4
+  become: true
+
+
+  vars:
+    web_pkg:				httpd
+    firewall_pkg:		firewalld
+    web_service:		httpd
+    firewall_service:		firewalld
+    python_pkg: python3-PyMySQL
+    rule:	http
+
+
+  tasks:
+
+
+    - name: Required packages are installed and up to date
+      ansible.builtin.dnf:
+        name: 
+          - "{{ web_pkg }}"
+          - "{{ firewall_pkg }}"
+          - "{{  python_pkg }}"
+        state: latest
+
+
+    - name: The {{ web_service }} service is started and enabled
+      ansible.builtin.service:
+        name: "{{ web_service }}"
+        state: started
+        enabled: true
+
+
+
+    - name: The {{ firewall_service }} service is started and enabled
+      ansible.builtin.service:
+        name: "{{ firewall_service }}"
+        state: started
+        enabled: true
+
+
+    - name: Ensures specific content exists in the /var/www/html/index.html file
+      ansible.builtin.copy:
+        content: 'Example web content'
+        dest: /var/www/html/index.html
+  
+
+
+
+    - name: Uses the firewalld module to ensure the firewall ports are open for the {{ rule }}  named in the rule variable.
+      ansible.posix.firewalld:
+        service: "{{ rule }}"
+        permanent: true
+        state: enabled
+        immediate: true
+
+
+
+- name: Ensure everything has been correctly configured for Apache 
+  hosts: localhost
+  become: false
+  tasks:
+    - name: Ensure the webserver is reachable
+      ansible.builtin.uri:
+        url: http://node4
+        status_code: 200
+
+     

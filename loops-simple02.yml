@@ -1,0 +1,17 @@
+---
+- name: simple loops
+  hosts: node1
+  become: true
+  vars:
+    pkgs:
+      - nmap
+      - socat
+      - bind-utils
+
+  tasks:
+
+    - name: Install packages using a loop
+      ansible.builtin.dnf:
+        name: "{{ item }}"
+        state: latest
+      loop: "{{ pkgs }}"

@@ -1,0 +1,36 @@
+---
+# tasks file for myvhost
+
+- name: Install the latest version of Apache
+  ansible.builtin.dnf:
+    name: httpd
+    state: latest
+
+- name: Ensure httpd is started and enabled
+  ansible.builtin.service:
+    name: httpd
+    state: started
+    enabled: true
+
+- name: vhost file is installed
+  ansible.builtin.template:
+    src: vhost.conf.j2
+    dest: /etc/httpd/conf.d/vhost.conf
+    owner: root
+    group: root
+    mode: '0644'
+  notify:
+    - restart httpd
+
+- name: create /var/www/vhosts
+  ansible.builtin.file:
+    path: /var/www/vhosts/{{ ansible_hostname }}
+    state: directory
+
+
+- name: HTML content is installed
+  ansible.builtin.copy:
+    src: files/
+    dest: "/var/www/vhosts/{{ ansible_hostname }}"
+
+
